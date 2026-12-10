@@ -1,11 +1,11 @@
 <div align="center">
-  <h1>botjev</h1>
+  <h1>warsubi</h1>
   <p><em>Personal GitHub Pages &amp; Collaborative Workspace</em></p>
 </div>
 
 ## Tentang Repositori Ini
 
-Repositori ini digunakan sebagai halaman utama **botjev.github.io** sekaligus ruang kolaborasi pengembangan proyek, dokumentasi, dan aset digital.
+Repositori ini digunakan sebagai halaman utama **warsubi.github.io** sekaligus ruang kolaborasi pengembangan proyek, dokumentasi, dan aset digital.
 
 ## Fokus Pengembangan
 
@@ -15,5 +15,5 @@ Repositori ini digunakan sebagai halaman utama **botjev.github.io** sekaligus ru
 
 ## Kolaborasi
 
-* Struktur & dokumentasi disusun bersama [@gadun](https://github.com/gadun).
+* Struktur & dokumentasi disusun bersama [@ayuvida](https://github.com/ayuvida).
 * Kontribusi perbaikan dokumentasi dan aset visual dilakukan melalui alur *Fork & Pull Request* agar setiap perubahan tercatat rapi.
