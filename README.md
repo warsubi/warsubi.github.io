@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>warsubi</h1>
+  <h1>hotelindah</h1>
   <p><em>Personal GitHub Pages &amp; Collaborative Workspace</em></p>
 </div>
 
@@ -15,5 +15,5 @@ Repositori ini digunakan sebagai halaman utama **warsubi.github.io** sekaligus r
 
 ## Kolaborasi
 
-* Struktur & dokumentasi disusun bersama [@ayuvida](https://github.com/ayuvida).
+* Struktur & dokumentasi disusun bersama [@warvida](https://github.com/warvida).
 * Kontribusi perbaikan dokumentasi dan aset visual dilakukan melalui alur *Fork & Pull Request* agar setiap perubahan tercatat rapi.
